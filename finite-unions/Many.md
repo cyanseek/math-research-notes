@@ -1,5 +1,7 @@
 # Simultaneous changes of labels on two disjoint chains
 
+[Complete Lean formalization](many/) · [Main declaration](many/FiniteUnionsMany.lean) · [Rebuild instructions and checks](many/README.md#reproduce-the-result)
+
 ## 1. A bound for finite unions
 
 Let $FU_2(k)$ be the least size of a ground set for which every $k$-coloring of the nonempty subsets has disjoint nonempty sets $X,Y$ with $X,Y,X\cup Y$ of one color. Let $R_j(3)$ be the $j$-color triangle Ramsey number.
@@ -147,6 +149,6 @@ Run `python -B audit_changes.py` with Python 3.10 or later. The [script](audit_c
 
 In the last test the labels are $\min(7-2\ell,\min_{i\in A}(5-i))$ on the ground set $\{0,\ldots,5\}$. The common last class is intersecting because it is supported on only $2\ell-1$ elements.
 
-The tests also cover 1,728 ordered triples and 20,736 ordered quadruples of distinct-endpoint pairs from four labels, 80 histogram extensions, the cyclic obstruction above and the invalid constant labeling. These finite checks exercise the argument. The proof for arbitrary parameters is in Sections 2–3.
+The tests also cover 1,728 ordered triples and 20,736 ordered quadruples of distinct-endpoint pairs from four labels, 80 histogram extensions, the cyclic obstruction above and the invalid constant labeling. These finite checks exercise the argument. The proof for arbitrary parameters is in Sections 2–3. The [Lean proof](many/FiniteUnionsMany.lean) covers the full parameter range. [Additional checks](many/Audit.lean) use nonconsecutive layers on eight points and prove the three-point obstruction directly.
 
 The argument and checks were developed with OpenAI Codex (GPT-6.3 Astra).

@@ -1,6 +1,6 @@
 # Two-sided flags and a finite unions bound
 
-[Generalization to several units of slack](Many.md). A parity argument with ordered partitions gives a saving linear in the number of colors.
+[Generalization to several units of slack](Many.md). A parity argument with ordered partitions gives a saving linear in the number of colors. The [complete Lean proof](many/) covers the general theorem and the choice of parameters.
 
 For $k$ colors, let $FU_2(k)$ be the least $n$ such that any coloring of the nonempty subsets of an $n$-element set has two disjoint nonempty sets $X,Y$ for which $X,Y,X\cup Y$ have the same color. Write $R_j(3)$ for the $j$-color triangle Ramsey number.
 

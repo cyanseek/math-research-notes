@@ -1,0 +1,17 @@
+name = "TwoEnds"
+defaultTargets = ["TwoEnds"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "TwoEnds"
+roots = [
+  "LeapsInBounds.Statements.FiniteUnions", "LeapsInBounds.Statements.MulticolorRamsey",
+  "LeapsInBounds.Proofs.MulticolorRamseyRecurrence",
+  "FlagParity", "FlagDetector", "FlagSum", "FlagWord", "FlagOrient", "FlagSplit",
+  "FlagBuild", "FlagCount", "FlagLayer", "FlagChange", "FlagBudget", "FlagMaximum",
+  "FiniteUnionsMany", "Audit"
+]
