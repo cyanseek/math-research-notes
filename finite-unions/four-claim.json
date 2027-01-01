@@ -1,0 +1,1 @@
+[{"id":"finite-unions-2-4-upper-64","statementModule":"LeapsInBounds.Statements.FiniteUnions","statement":"LeapsInBounds.FiniteUnions.UpperBound","args":[2,4,64],"proofModule":"LeapsInBounds.Proofs.FiniteUnionsFour","theorem":"LeapsInBounds.Proofs.FiniteUnionsFour.upper_4_64"}]
