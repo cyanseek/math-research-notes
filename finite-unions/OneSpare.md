@@ -67,6 +67,26 @@ g++ -std=c++20 -O3 -Wall -Wextra -pedantic hypergraph.cpp -o hypergraph
 ./hypergraph
 ~~~
 
-These are standalone finite computations. The Lean certificate linked from the earlier note proves 64. It does not certify the computations here.
+## Lean proof and replay
+
+The [63-point submission](https://github.com/daniel-munro/leaps-in-bounds/pull/1250) checks both Theorem 1 at 62 and the finite unions corollary. The C++ binaries above are not inputs to the proof.
+
+* [FiniteUnionsSlack](https://github.com/cyanseek/leaps-in-bounds/blob/88d1af3c36f3e9339095e2856d1747ea9b57198e/formal/LeapsInBounds/Proofs/FiniteUnionsSlack.lean) orders a **largest** flat set $A$ first. This works for the same reason as ordering the complement of a smallest nonflat set first. If the union of two $x$-sets differing by one exchange were nonflat, its complement would be a flat set of size $63-x-1$. When $2x+y\le62$ and $x+y>|A|$, that size is larger than $|A|$. Hence all the exchanges preserve color.
+* [WeightedSchur](https://github.com/cyanseek/leaps-in-bounds/blob/88d1af3c36f3e9339095e2856d1747ea9b57198e/formal/LeapsInBounds/Proofs/WeightedSchur.lean) proves that the search only removes impossible colors, and justifies choosing a single representative for the colors not yet used.
+* [WeightedSchurMasks](https://github.com/cyanseek/leaps-in-bounds/blob/88d1af3c36f3e9339095e2856d1747ea9b57198e/formal/LeapsInBounds/Proofs/WeightedSchurMasks.lean) divides the search into 345 terminal kernel computations and 220 joins. The [optional audit](audit_headers.py) reconstructs the 630 constraints with literal sets. On a full traversal it matched all 565 statements, visited 518,548 nodes, counted 99,926 dead ends and rejected four mutations of the initial data.
+
+Run in this directory with Python 3.10 or later, Git, and Lean managed by elan. The checkout pins Lean 4.36.0.
+
+~~~sh
+git clone https://github.com/cyanseek/leaps-in-bounds.git spare-copy
+git -C spare-copy checkout 88d1af3c36f3e9339095e2856d1747ea9b57198e
+python -B audit_headers.py spare-copy/formal/LeapsInBounds/Proofs/WeightedSchurMasks.lean
+cd spare-copy/formal
+lake exe cache get
+lake build LeapsInBounds.Proofs.FiniteUnionsSlack
+lake env lean -j1 --run ../scripts/check_lean.lean ../../spare-claim.json
+~~~
+
+The [checker input](spare-claim.json) asks for the original finite unions predicate with arguments 2, 4 and 63. On a fresh build, the repository checker returned `{}` in 485.025 seconds at about 9.34 GiB peak RSS. These measurements are from the contributor side. A second run rejected all three modified claims (62 points, five colors, or three sets). Those controls test the theorem type only.
 
 The argument, code and checks were developed using OpenAI Codex (GPT-6.3 Astra).
