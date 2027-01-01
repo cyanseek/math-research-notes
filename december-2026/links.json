@@ -1,0 +1,556 @@
+{
+  "revision": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+  "review": "unchecked",
+  "manuscripts": [
+    {
+      "family": 388,
+      "path": "preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-I-Vorticity-preparation-by-potential-flows-December-28-2026/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 388,
+      "path": "preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-II-Harmonic-fields-generated-by-vortex-layers-December-28-2026/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 388,
+      "path": "preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-III-Pressure-feedback-in-a-viscous-shear-flow-December-28-2026/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 388,
+      "path": "preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 388,
+      "path": "preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-V-Returning-profiles-and-control-across-viscosities-December-28-2026/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 391,
+      "path": "preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 391,
+      "path": "preprints/Symplectic-approximation-and-scattering-in-the-Newtonian-three-body-problem-December-29-2026/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 391,
+      "path": "preprints/Tidal-observation-and-steering-in-the-Newtonian-N-body-problem-December-29-2026/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 391,
+      "path": "preprints/Universal-computation-and-algorithmic-randomness-in-Newtonian-gravity-December-29-2026/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 391,
+      "path": "preprints/Newtonian-explosions-and-superlinear-escape-in-the-semiclassical-limit-December-29-2026/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 390,
+      "path": "preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 390,
+      "path": "preprints/Vacuum-gravitational-collapse-II-Gravitational-radiation-and-the-endpoints-of-null-infinity-December-30-2026/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 390,
+      "path": "preprints/Vacuum-gravitational-collapse-III-Vacuum-waves-and-the-focusing-of-light-December-30-2026/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 390,
+      "path": "preprints/Vacuum-gravitational-collapse-IV-Stabilization-by-focused-gravitational-waves-December-30-2026/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 390,
+      "path": "preprints/Vacuum-gravitational-collapse-V-Stable-attractors-and-curvature-growth-in-vacuum-collapse-December-30-2026/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 390,
+      "path": "preprints/Vacuum-gravitational-collapse-VI-Black-hole-formation-and-the-concealment-of-vacuum-singularities-December-30-2026/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/II/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/III/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/IV/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/V/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/VI/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/VII.A/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/VII.B/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/VIII/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/IX/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/X.A/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/X/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XI/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XII/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XIII/paper.pdf",
+      "listed_source": true
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XIV/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XV/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XV.A/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XV.B/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XVI/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.A/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.B/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.C/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.D/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XVII/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XVIII/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XIX/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XX/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XXI/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XXII/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XXIII/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XXIV/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XXV/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI.A/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVII/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVIII/paper.pdf",
+      "listed_source": false
+    },
+    {
+      "family": 389,
+      "path": "preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/paper.pdf",
+      "listed_source": false
+    }
+  ],
+  "declarations": [
+    {
+      "family": 388,
+      "theorem": "OAI.MathematicalPhysics.NavierStokes.Millennium.not_navier_stokes_existence_and_smoothness_R3",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/NavierStokes.lean#L237-L239",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NavierStokes/Millennium.lean#L82",
+      "signature_sha256": "994e4c1bebd2eb688d0ca5bfa236591ef01811a8450109f7f33e27c46dd6325e"
+    },
+    {
+      "family": 388,
+      "theorem": "OAI.MathematicalPhysics.NavierStokes.Millennium.not_navier_stokes_existence_and_smoothness_periodic",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/NavierStokes.lean#L243-L245",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NavierStokes/Millennium.lean#L89",
+      "signature_sha256": "37f925381faae039071987d67ee0d0acf7f56443447d99c83967bbf5705373e9"
+    },
+    {
+      "family": 388,
+      "theorem": "OAI.MathematicalPhysics.NavierStokes.Millennium.navier_stokes_breakdown_R3",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/NavierStokes.lean#L249-L252",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NavierStokes/Millennium.lean#L98",
+      "signature_sha256": "508057d8ba3d3d35c1ccbee042a07560bf8aa89eff199684813d916a1993853d"
+    },
+    {
+      "family": 388,
+      "theorem": "OAI.MathematicalPhysics.NavierStokes.Millennium.navier_stokes_breakdown_periodic",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/NavierStokes.lean#L256-L259",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NavierStokes/Millennium.lean#L110",
+      "signature_sha256": "100750b0281d3acbe318d7e365808af42a9560e2e3045eb562e22f82b66bd1d4"
+    },
+    {
+      "family": 388,
+      "theorem": "OAI.MathematicalPhysics.NavierStokes.WholeSpace.stable_first_singularities",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/NavierStokesStableBlowup.lean#L232-L248",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NavierStokes/WholeSpace/StableFirstSingularities.lean#L27",
+      "signature_sha256": "ccc96662fd24da55a7f308b32d754fbda207cd5263f291013e8ffb553591b9e6"
+    },
+    {
+      "family": 388,
+      "theorem": "OAI.MathematicalPhysics.NavierStokes.WholeSpace.prescribe_first_singularities_holder",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/NavierStokesPrescribedBlowup.lean#L226-L247",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NavierStokes/WholeSpace/JointFirstSingularities.lean#L72",
+      "signature_sha256": "6c739f419e55bb6bd2ae67ad041ba3dcf78e3a9216824e09bfa85f9bdf05362d"
+    },
+    {
+      "family": 388,
+      "theorem": "OAI.MathematicalPhysics.NavierStokes.WholeSpace.alternate_on_ray",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/NavierStokesPrescribedBlowup.lean#L254-L266",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NavierStokes/WholeSpace/FirstSingularities.lean#L75",
+      "signature_sha256": "7e2d65b79795d5159fc7324c64ca9795f9f6d2514ba3b51ffc8995cdf3d5f388"
+    },
+    {
+      "family": 388,
+      "theorem": "OAI.MathematicalPhysics.NavierStokes.WholeSpace.prepare_vorticity",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/NavierStokesVorticityPreparation.lean#L173-L183",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NavierStokes/WholeSpace/VorticityPreparation.lean#L31",
+      "signature_sha256": "dd9c3e25a7df261c2285271dd441f8bcfc7bcd5ccc0b359e8534408d7a48bbda"
+    },
+    {
+      "family": 388,
+      "theorem": "OAI.MathematicalPhysics.Euler.WholeSpace.prescribed_local_flows",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/EulerLocalFlows.lean#L91-L108",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/Euler/WholeSpace/PrescribedLocalFlows.lean#L31",
+      "signature_sha256": "0c86528d593ad724fef5c394b06f32a170f4fcb3a3822226023dc152ecb2344d"
+    },
+    {
+      "family": 388,
+      "theorem": "OAI.MathematicalPhysics.Euler.WholeSpace.emit_harmonic_jets",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/EulerHarmonicJets.lean#L154-L162",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/Euler/WholeSpace/HarmonicJetEmission.lean#L108",
+      "signature_sha256": "738b3f242a3f70728a84a82aaaa3940518c1625d133b5c11a34f5eb3850922e1"
+    },
+    {
+      "family": 388,
+      "theorem": "OAI.MathematicalPhysics.NavierStokes.WholeSpace.prepare_at_common_time",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/NavierStokesViscosityPreparation.lean#L200-L215",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NavierStokes/WholeSpace/ViscosityPreparation.lean#L30",
+      "signature_sha256": "949caca51277f02ca830be7a6ab988d27d86c437a41bf49e60db1ee306b4f8f8"
+    },
+    {
+      "family": 388,
+      "theorem": "OAI.MathematicalPhysics.NavierStokes.WholeSpace.small_data_cannot_prepare",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/NavierStokesViscosityPreparation.lean#L220-L227",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NavierStokes/WholeSpace/ViscosityPreparation.lean#L81",
+      "signature_sha256": "7d0d2fc3c72b6d975876e6e351b34f342342032cd17bcf02e484a9329e9bfd58"
+    },
+    {
+      "family": 389,
+      "theorem": "OAI.NumberTheory.Langlands.HeckeLFunctions.HeckeFront.heckeRiemannHypothesis",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/HeckeRiemannHypothesis.lean#L24-L38",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Challenges/HeckeRiemannHypothesis.lean#L25",
+      "signature_sha256": "9b361555b0a53bb8fc89e674f551e75e89f27f22a29e329c4f3191a242768630"
+    },
+    {
+      "family": 389,
+      "theorem": "OAI.NumberTheory.Langlands.WeightMonodromy.finiteImageOfUnramifiedAtP",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/UnramifiedFontaineMazur.lean#L14-L23",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Challenges/UnramifiedFontaineMazur.lean#L21",
+      "signature_sha256": "13bb95847b2920e9c1e506075125022b775d7b2921ae5c3db896eb7525d16d2c"
+    },
+    {
+      "family": 389,
+      "theorem": "OAI.NumberTheory.Langlands.Challenges.generalizedRamanujan",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/GeneralizedRamanujan.lean#L314-L322",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Challenges/GeneralizedRamanujan.lean#L245",
+      "signature_sha256": "66aa3187f32b5dc2ddc99b4c850c2d244737843de94e6cbd911c4d60c269df8c"
+    },
+    {
+      "family": 389,
+      "theorem": "OAI.NumberTheory.Langlands.Challenges.grandRiemannHypothesis",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/GrandRiemannHypothesis.lean#L317-L325",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Challenges/GrandRiemannHypothesis.lean#L38",
+      "signature_sha256": "b5071c2bb014d40a457dc4bf9488b9acbc924136eecf13f2dc046f338590ea4c"
+    },
+    {
+      "family": 389,
+      "theorem": "OAI.NumberTheory.Langlands.Challenges.strongArtin",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/StrongArtin.lean#L329-L339",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Challenges/StrongArtin.lean#L51",
+      "signature_sha256": "f920c782c365975c2c8b66e61a007a5cf2118480ff84b31a58949fd75a0b82b6"
+    },
+    {
+      "family": 389,
+      "theorem": "OAI.NumberTheory.Langlands.Challenges.langlandsFunctoriality",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/LanglandsFunctoriality.lean#L312-L324",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Challenges/LanglandsFunctoriality.lean#L36",
+      "signature_sha256": "f8168a3004c6600fc91bc9849b1ecb811200fd781e235e83cf789f3d9ba14bbc"
+    },
+    {
+      "family": 389,
+      "theorem": "OAI.NumberTheory.Langlands.Challenges.globalLanglandsGroup",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/GlobalLanglandsGroup.lean#L381-L388",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Challenges/GlobalLanglandsGroup.lean#L95",
+      "signature_sha256": "216444824a04291db7f5d0fe7af9fbbf6d261899e9907e2747a4c51b632767f4"
+    },
+    {
+      "family": 389,
+      "theorem": "OAI.NumberTheory.Langlands.Challenges.GaloisTheory.weightMonodromy",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/WeightMonodromy.lean#L560-L570",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Challenges/WeightMonodromy.lean#L571",
+      "signature_sha256": "b6aa101de68abfb85763e07572de513b7a34cd1e6a2317df5e57fa5661b22399"
+    },
+    {
+      "family": 389,
+      "theorem": "OAI.NumberTheory.Langlands.Challenges.GaloisTheory.galoisReciprocity",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/GaloisReciprocity.lean#L1168-L1175",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Challenges/GaloisReciprocity.lean#L501",
+      "signature_sha256": "11b942c491ccd405969f944b291777ae4574448ce11c8559398fc68b971b1640"
+    },
+    {
+      "family": 389,
+      "theorem": "OAI.NumberTheory.Langlands.Challenges.Hasse.hasseWeil",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/HasseWeil.lean#L391-L401",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Challenges/HasseWeil.lean#L346",
+      "signature_sha256": "2e6331973805912aa53b1a0e4687629ffd869554739f82e2bc4a27b74c1ca3da"
+    },
+    {
+      "family": 389,
+      "theorem": "OAI.NumberTheory.Langlands.Challenges.GaloisTheory.blochKato",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/BlochKato.lean#L649-L658",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Challenges/BlochKato.lean#L285",
+      "signature_sha256": "23593c02fe9a090db7ca6793cc7bf1f163c7a3392416cdd8d55f0c2cdf5699c1"
+    },
+    {
+      "family": 390,
+      "theorem": "OAI.MathematicalPhysics.VacuumCollapse.CosmicCensorship.cosmicCensorship",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/CosmicCensorship.lean#L730-L734",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/VacuumCollapse/CosmicCensorship/CosmicCensorship.lean#L53",
+      "signature_sha256": "5495677f1b62b6cc69bfa2fb044772f72b0a033436951cbd2227af4c9f04bcbb"
+    },
+    {
+      "family": 390,
+      "theorem": "OAI.MathematicalPhysics.VacuumCollapse.CosmicCensorship.fullyVisibleBranching",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/CauchyHorizonBranching.lean#L1723-L1728",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/VacuumCollapse/CosmicCensorship/CauchyHorizonBranching.lean#L335",
+      "signature_sha256": "fe92e674096c185723fe0cd4d6cae981ec6dfc614f61c1d94397312e24baee8d"
+    },
+    {
+      "family": 390,
+      "theorem": "OAI.MathematicalPhysics.VacuumCollapse.SmoothBranching.branchingThroughCreases",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/CauchyHorizonBranching.lean#L1753-L1762",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/VacuumCollapse/CosmicCensorship/CauchyHorizonBranching.lean#L438",
+      "signature_sha256": "b7047db27d19588256643a586576fcb45b9d2052bb50af1a42704390e29b5ff4"
+    },
+    {
+      "family": 390,
+      "theorem": "OAI.MathematicalPhysics.VacuumCollapse.SmoothBranching.ADS.Coordinates.nonResidual",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/AntiDeSitterCosmicCensorship.lean#L807-L807",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/AntiDeSitterCosmicCensorship.lean#L352",
+      "signature_sha256": "1e88be1d1a65f8a721cb3c056cb3978510da2e40986ec01ee0465565c46de192"
+    },
+    {
+      "family": 390,
+      "theorem": "OAI.MathematicalPhysics.VacuumCollapse.LightFocusing.Beam.Observation.vacuumWaveFocusing",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/VacuumWaveFocusing.lean#L731-L735",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/VacuumCollapse/LightFocusing/VacuumWaveFocusing.lean#L253",
+      "signature_sha256": "ca874474320a370b1c6fb6188994fbb920d47c1bd67dc83f052bbb94e278c344"
+    },
+    {
+      "family": 390,
+      "theorem": "OAI.MathematicalPhysics.VacuumCollapse.StableAttractors.Results.stableNakedSingularities",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/StableNakedSingularities.lean#L1478-L1483",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/VacuumCollapse/StableAttractors/StableNakedSingularities.lean#L38",
+      "signature_sha256": "63b8613cb465afb14b1da8982626517e909c878744738c70e58f9f5241d224ce"
+    },
+    {
+      "family": 390,
+      "theorem": "OAI.MathematicalPhysics.VacuumCollapse.StableAttractors.Results.multipleVacuumSingularities",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/MultipleVacuumSingularities.lean#L1169-L1175",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/VacuumCollapse/StableAttractors/MultipleVacuumSingularities.lean#L40",
+      "signature_sha256": "740ddf917da6f954ed6c8e12089d4e9ea0b0325ae56df2bc86294702b1585f48"
+    },
+    {
+      "family": 390,
+      "theorem": "OAI.MathematicalPhysics.VacuumCollapse.BlackHoleFormation.Thresholds.twoThresholds",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/BlackHoleFormation.lean#L1232-L1243",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/VacuumCollapse/BlackHoleFormation/BlackHoleFormation.lean#L126",
+      "signature_sha256": "d78780d6e3e93db43db390c902cd54fd245abc55ca90d6356981b99ccbc1e227"
+    },
+    {
+      "family": 391,
+      "theorem": "OAI.MathematicalPhysics.NewtonianMotion.almostEverywhereComplete",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/NewtonianEscapeThreshold.lean#L39-L41",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NewtonianGravity/One/NewtonianEscapeThreshold.lean#L42",
+      "signature_sha256": "5fc3c378033ccb160a19eb3805fece299c6ba32cb55c7431e828f27cddcffbe2"
+    },
+    {
+      "family": 391,
+      "theorem": "OAI.MathematicalPhysics.NewtonianMotion.positiveVolumeEscape",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/NewtonianEscapeThreshold.lean#L46-L50",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NewtonianGravity/One/NewtonianEscapeThreshold.lean#L51",
+      "signature_sha256": "df915dfd21d7f9bbf780898286c7928c5c2e2d15a61d9c785fad0b653f9bee97"
+    },
+    {
+      "family": 391,
+      "theorem": "OAI.MathematicalPhysics.NewtonianMotion.almostEverywhereAsymptoticVelocity",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/SuperhyperbolicEscapeThreshold.lean#L40-L44",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NewtonianGravity/One/SuperhyperbolicEscapeThreshold.lean#L20",
+      "signature_sha256": "9e55e89885a277dedaca1543f2fa4eb0d4b493e1f4adbde0ac72e47fa78e2663"
+    },
+    {
+      "family": 391,
+      "theorem": "OAI.MathematicalPhysics.NewtonianMotion.positiveVolumeSuperhyperbolic",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/SuperhyperbolicEscapeThreshold.lean#L49-L53",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NewtonianGravity/One/SuperhyperbolicEscapeThreshold.lean#L33",
+      "signature_sha256": "5bd3b28017140f900a189d967a35a780ad4c41c1aa5988077d4d42f66c8963de"
+    },
+    {
+      "family": 391,
+      "theorem": "OAI.MathematicalPhysics.ThreeBody.Two.symplecticApproximation",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/ThreeBodySymplecticApproximation.lean#L562-L570",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NewtonianGravity/Two/ThreeBodySymplecticApproximation.lean#L494",
+      "signature_sha256": "a7fa58818d567b0369ce26fc5b1df326af83a217208baface4868cf901ca931d"
+    },
+    {
+      "family": 391,
+      "theorem": "OAI.MathematicalPhysics.NewtonianMotion.gaussianHaltingProbability",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/NewtonianHaltingProbability.lean#L61-L73",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NewtonianGravity/Four/NewtonianHaltingProbability.lean#L80",
+      "signature_sha256": "0ed08688c45607017aec8ca695c18ec7d943924d0638c581af2352966ee555ff"
+    },
+    {
+      "family": 391,
+      "theorem": "OAI.MathematicalPhysics.NewtonianQuantum.semiclassicalEscape",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/NewtonianSemiclassicalEscape.lean#L96-L112",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NewtonianGravity/Five/NewtonianSemiclassicalEscape.lean#L191",
+      "signature_sha256": "f8a1bb0f712b015ef5f789b1753a748152b5ebbf7b54fdcb71beddbbbc51c2e0"
+    },
+    {
+      "family": 391,
+      "theorem": "OAI.MathematicalPhysics.NewtonianEntanglement.sixBodyEntanglement",
+      "target": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/NewtonianEntanglement.lean#L105-L125",
+      "proof": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/MathematicalPhysics/NewtonianGravity/Five/NewtonianEntanglement.lean#L102",
+      "signature_sha256": "a9595856251ac8bfde944d06c06d8c30cab1a4dcdb1ff7b0b63b1993601cdcae"
+    }
+  ]
+}
