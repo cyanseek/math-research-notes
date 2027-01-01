@@ -44,7 +44,7 @@ assert all(not (w[x-1] == w[y-1] == w[x+y-1])
            for x in range(1, 61) for y in range(x, 62 - 2*x))
 ~~~
 
-Every smaller instance follows by restriction. This word need not come from a subset coloring.
+Every smaller instance follows by restriction. This word need not come from a subset coloring. The [short Lean check](Sharp.lean) proves that the word works at 61. It also checks a failure at 62, namely $x=2$, $y=58$, $x+y=60$. With Lean 4.36.0, run `lean Sharp.lean` from this directory. Only the standard library is needed.
 
 For $D=62$ we use two independent traversals.
 
